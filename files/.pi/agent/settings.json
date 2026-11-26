@@ -1,7 +1,12 @@
 {
   "defaultProvider": "claude-bridge",
   "defaultModel": "claude-opus-5-5",
-  "showCacheMissNotices": true,
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
+  },
   "hideThinkingBlock": false,
   "steeringMode": "all",
   "followUpMode": "all",
@@ -42,7 +47,7 @@
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:pi-subagents",
     "npm:pi-web-access",
-    "npm:pi-codex-tools",
+    "npm:@d3ara1n/pi-apply-patch",
     "npm:pi-footer",
     "npm:@georgebashi/pi-retry",
     "https://github.com/ibuki2003/pirc",
@@ -50,5 +55,5 @@
     "npm:billion-context-pi",
     "npm:pi-claude-bridge"
   ],
-  "lastChangelogVersion": "1.5.2"
+  "lastChangelogVersion": "1.6.1"
 }
