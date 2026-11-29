@@ -142,16 +142,7 @@ return {
         template = nil
       },
       picker = { name = "telescope.nvim" },
-      note_id_func = function(title)
-        if title ~= nil then
-          return title:gsub("%s+", "-"):lower()
-        else
-          local s = ""
-          for _ = 1, 4 do
-            s = s .. string.char(math.random(97, 122))
-          end
-        end
-      end,
+      frontmatter = { enabled = false, },
     },
   },
   {
