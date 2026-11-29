@@ -8,11 +8,11 @@ let
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "poppup";
-  version = "0.1.0";
+  version = "0.2.0";
 
   src = fetchurl {
     url = "https://github.com/ibuki2003/poppup/releases/download/v${finalAttrs.version}/poppup-${finalAttrs.version}-unsigned.xpi";
-    hash = "sha256-U8FA7P7VWYzU4yWshdxIDZQ8asRwj0/ikxJwS4jrh5A=";
+    hash = "sha256-RFdQy2Q6UpKe5IpozAogRlYvRln2HE6MbUBVgrnrGpo=";
   };
 
   dontUnpack = true;
@@ -30,6 +30,6 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   meta = {
     description = "Open URLs received through a custom protocol in popup windows";
     homepage = "https://github.com/ibuki2003/poppup";
-    mozPermissions = [ "storage" ];
+    mozPermissions = [ "storage" "sessions" ];
   };
 })

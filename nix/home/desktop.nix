@@ -166,12 +166,22 @@ in
       sdrpp
     ];
     cliPackages = [ ];
+    extraApps = {
+      darktable-cli = {
+        package = pkgs.darktable;
+        exe = "darktable-cli";
+        cliOnly = true;
+      };
+    };
   };
 
   programs = {
     firefox = {
       enable = true;
       package = pkgs.firefox-devedition;
+      # profileへ置くとFirefoxが更新を検知できないため、policy経由で入れる
+      # https://github.com/nix-community/home-manager/issues/5652
+      globalExtensions = [ mypkgs.poppup ];
       nativeMessagingHosts = [
         pkgs.kdePackages.plasma-browser-integration
       ];
@@ -195,12 +205,6 @@ in
           # allow unsigned extensions; Keep in mind that this is a security risk,
           # and you should only install extensions from trusted sources.
           "xpinstall.signatures.required" = false;
-        };
-        extensions = {
-          packages = [ mypkgs.poppup ];
-          exhaustivePermissions = true;
-          exactPermissions = true;
-          settings."poppup@ibuki2003".permissions = [ "storage" ];
         };
       };
     };
