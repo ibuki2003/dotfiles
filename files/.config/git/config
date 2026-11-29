@@ -1,55 +1,55 @@
 [user]
-    name = 'ibuki2003'
-    email = 'main@fuwa.dev'
+  name = 'ibuki2003'
+  email = 'main@fuwa.dev'
 [init]
-    defaultBranch = master
+  defaultBranch = master
 [core]
-    quotepath = off
-    editor = nvim
-    pager = delta
-    quotepath = false
-    autocrlf = input
+  quotepath = off
+  editor = nvim
+  pager = delta
+  quotepath = false
+  autocrlf = input
 [interactive]
-    diffFilter = delta --color-only
+  diffFilter = delta --color-only
 [diff]
-    tool = vimdiff
-    algorithm = histogram
-    colorMoved = dimmed-zebra
+  tool = vimdiff
+  algorithm = histogram
+  colorMoved = dimmed-zebra
 [difftool]
-    prompt = false
+  prompt = false
 [mergetool "neovimdiff"]
   cmd = nvim -d $LOCAL $MERGED $REMOTE -c 'wincmd l' -c 'wincmd J'
 [merge]
   tool = neovimdiff
-    conflictstyle = zdiff3
+  conflictstyle = zdiff3
 [mergetool]
-    prompt = false
+  prompt = false
 [push]
-    autoSetupRemote = true
+  autoSetupRemote = true
 [pull]
-    ff = only
+  ff = only
 [fetch]
-    prune = true
+  prune = true
 
 [filter "lfs"]
-    process = git-lfs filter-process
-    required = true
-    clean = git-lfs clean -- %f
-    smudge = git-lfs smudge -- %f
+  process = git-lfs filter-process
+  required = true
+  clean = git-lfs clean -- %f
+  smudge = git-lfs smudge -- %f
 
 [delta]
-    navigate = true
-    dark = true
-    side-by-side = true
-    line-numbers = true
+  navigate = true
+  dark = true
+  side-by-side = true
+  line-numbers = true
 
 [github]
   user = 'ibuki2003'
 [ghq]
-    root = ~/dev/repo
-    user = ibuki2003
+  root = ~/dev/repo
+  user = ibuki2003
 
 [include]
-    path = ~/.gitconfig.local
+  path = ~/.gitconfig.local
 [alias]
-	recommit = !git commit -eF $(git rev-parse --git-dir)/COMMIT_EDITMSG
+  recommit = !git commit -eF $(git rev-parse --git-dir)/COMMIT_EDITMSG
