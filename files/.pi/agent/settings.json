@@ -44,7 +44,6 @@
     "openrouter/xiaomi/mimo-v2.6-pro"
   ],
   "packages": [
-    "npm:@juicesharp/rpiv-ask-user-question",
     "npm:pi-subagents",
     "npm:pi-web-access",
     "npm:@d3ara1n/pi-apply-patch",
@@ -54,6 +53,5 @@
     "npm:pi-updater",
     "npm:billion-context-pi",
     "npm:pi-claude-bridge"
-  ],
-  "lastChangelogVersion": "1.6.1"
+  ]
 }
