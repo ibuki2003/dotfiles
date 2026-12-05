@@ -126,7 +126,7 @@
     },
     "defmt-print": {
         "cargoLock": null,
-        "date": "2026-10-30",
+        "date": "2026-12-04",
         "extract": null,
         "name": "defmt-print",
         "passthru": null,
@@ -138,12 +138,12 @@
             "name": null,
             "owner": "knurling-rs",
             "repo": "defmt",
-            "rev": "7eda70245fc817d4a9414df0d2265373729c09b4",
-            "sha256": "sha256-ww8Es8x2SH6qn2V6TUvNc+KJuiybU5g0F8ElcjCp/ks=",
+            "rev": "5742b8d0d3d2537cdcba7fc9b7b05c68ffecea67",
+            "sha256": "sha256-wnHHH8LZUCTtj4pnl+xK7cn8t2eJYbAwsH4OXTEj8DI=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "7eda70245fc817d4a9414df0d2265373729c09b4"
+        "version": "5742b8d0d3d2537cdcba7fc9b7b05c68ffecea67"
     },
     "memvis": {
         "cargoLock": {
@@ -174,13 +174,13 @@
     "niri": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-Vf+Ea6sgZ2fn+NU1m0wtIl6MJIOyXZ2BBlwd_HDYKio=/Cargo.lock",
+                "sha256-rKSRxjoZk2_zxcRRtRphn3NBBWdL0EUBbnVj4qAfi2Q=/Cargo.lock",
                 {
-                    "smithay-0.7.0": "sha256-s5PFS0TQd+5ueI9AKRFloa3e5jir1GtwH+dckZ6e7yA="
+                    "smithay-0.7.0": "sha256-Yn7oLcMYLdve2COfYBKyr9zYMvGZBdgPeED2oWM4Vpg="
                 }
             ]
         },
-        "date": "2026-10-29",
+        "date": "2026-12-05",
         "extract": null,
         "name": "niri",
         "passthru": null,
@@ -192,12 +192,12 @@
             "name": null,
             "owner": "niri-wm",
             "repo": "niri",
-            "rev": "b22eb842ca9506d4e2ff997b116031cdb3f650f8",
-            "sha256": "sha256-Vf+Ea6sgZ2fn+NU1m0wtIl6MJIOyXZ2BBlwd/HDYKio=",
+            "rev": "cdd93aa124872d7e6e13a8bac95522e688d7583d",
+            "sha256": "sha256-rKSRxjoZk2/zxcRRtRphn3NBBWdL0EUBbnVj4qAfi2Q=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "b22eb842ca9506d4e2ff997b116031cdb3f650f8"
+        "version": "cdd93aa124872d7e6e13a8bac95522e688d7583d"
     },
     "nix-store-mesh": {
         "cargoLock": {

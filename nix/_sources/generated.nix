@@ -92,15 +92,15 @@
   };
   defmt-print = {
     pname = "defmt-print";
-    version = "7eda70245fc817d4a9414df0d2265373729c09b4";
+    version = "5742b8d0d3d2537cdcba7fc9b7b05c68ffecea67";
     src = fetchFromGitHub {
       owner = "knurling-rs";
       repo = "defmt";
-      rev = "7eda70245fc817d4a9414df0d2265373729c09b4";
+      rev = "5742b8d0d3d2537cdcba7fc9b7b05c68ffecea67";
       fetchSubmodules = false;
-      sha256 = "sha256-ww8Es8x2SH6qn2V6TUvNc+KJuiybU5g0F8ElcjCp/ks=";
+      sha256 = "sha256-wnHHH8LZUCTtj4pnl+xK7cn8t2eJYbAwsH4OXTEj8DI=";
     };
-    date = "2026-10-30";
+    date = "2026-12-04";
   };
   memvis = {
     pname = "memvis";
@@ -122,21 +122,21 @@
   };
   niri = {
     pname = "niri";
-    version = "b22eb842ca9506d4e2ff997b116031cdb3f650f8";
+    version = "cdd93aa124872d7e6e13a8bac95522e688d7583d";
     src = fetchFromGitHub {
       owner = "niri-wm";
       repo = "niri";
-      rev = "b22eb842ca9506d4e2ff997b116031cdb3f650f8";
+      rev = "cdd93aa124872d7e6e13a8bac95522e688d7583d";
       fetchSubmodules = false;
-      sha256 = "sha256-Vf+Ea6sgZ2fn+NU1m0wtIl6MJIOyXZ2BBlwd/HDYKio=";
+      sha256 = "sha256-rKSRxjoZk2/zxcRRtRphn3NBBWdL0EUBbnVj4qAfi2Q=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-Vf+Ea6sgZ2fn+NU1m0wtIl6MJIOyXZ2BBlwd_HDYKio=/Cargo.lock";
+      lockFile = ./. + "/sha256-rKSRxjoZk2_zxcRRtRphn3NBBWdL0EUBbnVj4qAfi2Q=/Cargo.lock";
       outputHashes = {
-        "smithay-0.7.0" = "sha256-s5PFS0TQd+5ueI9AKRFloa3e5jir1GtwH+dckZ6e7yA=";
+        "smithay-0.7.0" = "sha256-Yn7oLcMYLdve2COfYBKyr9zYMvGZBdgPeED2oWM4Vpg=";
       };
     };
-    date = "2026-10-29";
+    date = "2026-12-05";
   };
   nix-store-mesh = {
     pname = "nix-store-mesh";
