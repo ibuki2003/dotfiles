@@ -4,6 +4,23 @@
   ...
 }:
 (self: super: {
+  discord =
+    assert with super.lib; assertMsg (! lists.any (a: strings.hasPrefix "jq-" a.name) super.discord.unwrappedDiscord.nativeBuildInputs)
+      "nix/overlay.nix: upstream already includes the fix";
+    super.discord.override (_: {
+      # Backport of nixpkgs#596428
+      unwrappedDiscord = super.discord.unwrappedDiscord.overrideAttrs (old: {
+        nativeBuildInputs = old.nativeBuildInputs ++ [ super.jq ];
+        postInstall = (old.postInstall or "") + ''
+          for app in $out/opt/*/; do
+            jq --arg root "''${app}modules" '. + { disableUpdater: true, localModulesRoot: $root }' \
+              "$app/resources/build_info.json" > build_info.json
+            install -m444 build_info.json "$app/resources/build_info.json"
+          done
+        '';
+      });
+    });
+
   verilator = super.verilator.override {
     # Match GCC's default C++20 ABI used by Verilator's SystemC tests.
     systemc = super.systemc.overrideAttrs (old: {
