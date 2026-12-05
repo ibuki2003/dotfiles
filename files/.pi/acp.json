@@ -1,0 +1,14 @@
+{
+  "#": "ACP injects compression nudge _randomly_. But after compression prefix mismatching may cause, especially on proprietary models, and if nudge is ignored it disappears. Therefore this mechanism is _very_ bad idea!",
+  "compress": {
+    "promptPack": "lean",
+    "nudgeGrowthTokens": 100000000
+  },
+  "promptSections": {
+    "whenToCompress": "WHEN TO COMPRESS\n\n- Routine nudges are off; compressing is your own call. Do it only as the last action of a turn, after the user's request is fully done: write your final report, then call compress at the end of that same message. After the compress result, end the turn without writing any text.\n- Fold only output of phases that are clearly finished: consumed tool outputs, finished explorations, resolved threads. Keep the current working area raw; when unsure, leave it (decompress can recover mistakes).",
+    "whenNotToCompress": "WHEN NOT TO COMPRESS\n\n- Mid-task, including between steps of a planned sequence (e.g. between the files of one change): a fold rewrites earlier context and discards your in-progress reasoning.\n- Small ranges: if the fold would save less than ~10K tokens, skip it; a fold re-bills all context after its point.\n- While discussing a proposal/design/requirements with the user, do not fold the discussion; if a message must stay verbatim, exclude it from the range instead of compressing it.\n- Exception: a context-limit alert means compress now (consumed tool outputs first, never live content)."
+  },
+  "nudgeSections": {
+    "efficiencyNote": "Advisory notice, not a user request. Do not act on it mid-task; follow WHEN TO COMPRESS."
+  }
+}

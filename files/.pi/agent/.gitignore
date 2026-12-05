@@ -1,7 +1,15 @@
 sessions
+missions
+logs
 auth.json
 models-store.json
 trust.json
 extensions/rtk.ts
 */last-seen-version.json
 pirc.json
+
+.billion-context*
+crashes.json
+run-history.jsonl
+update-cache.json
+
