@@ -82,4 +82,7 @@
 
     }
   );
+    strongswan = super.strongswan.overrideAttrs (old: {
+    configureFlags = old.configureFlags ++ [ "--enable-ikev1" ];
+  });
 })
