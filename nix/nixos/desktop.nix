@@ -41,8 +41,9 @@
             # ppp0のピアアドレスを取得
             PEER=$(ip route show dev "$IFACE" proto kernel \
                 | cut -d' ' -f1 | grep -v '/' | head -n1)
+            # カーネルが作るmetric 0とNMが再投入するmetric 50の両方を消す
             if [[ -n "$PEER" ]]; then
-              ip route del "$PEER" dev "$IFACE" proto kernel
+              while ip route del "$PEER" dev "$IFACE" proto kernel 2>/dev/null; do :; done
             fi
           '';
         }
