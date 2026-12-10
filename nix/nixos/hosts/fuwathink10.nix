@@ -33,6 +33,9 @@
     "i915.enable_dc=4"
     "i915.enable_fbc=1"
     "i915.enable_guc=1"
+
+    # Avoid the Realtek HDA crash on suspend without patching the kernel.
+    "module_blacklist=snd_sof_pci_intel_tgl,snd_hda_intel,snd_soc_avs"
   ];
 
   boot.loader.systemd-boot = {
