@@ -89,8 +89,8 @@ export default function (pi: ExtensionAPI) {
             formatWindow(claudeusage.seven_day, "7d")
           ],
         ]; //.filter((value): value is string => !!value);
-        const sections1 = sections.map(segments => segments.filter((value): value is string => !!value).join(" · "));
-        const all = sections1.join(" | ");
+        const sections1 = sections.map(segments => segments.filter((value): value is string => !!value).join(""));
+        const all = sections1.join(" · ");
         if (current === generation) ctx.ui.setStatus(STATUS_KEY, all);
       } catch {
         // Keep the last successful value when a refresh fails.
